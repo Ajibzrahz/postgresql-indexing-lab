@@ -5,7 +5,9 @@
   "description": "A hands-on PostgreSQL project exploring foreign keys, cascading deletes, indexing, and query performance using Node.js and pg.",
   "type": "module",
   "scripts": {
-    "start": "node src/server.js"
+    "start": "node src/main.js",
+    "experiment:lookup": "node Experiment-1/src/lookup.js",
+    "experiment:lookups": "node Experiment-1/src/lookup.js"
   },
   "keywords": [
     "postgresql",
