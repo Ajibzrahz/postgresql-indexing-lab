@@ -7,7 +7,8 @@
   "scripts": {
     "start": "node src/main.js",
     "experiment:lookup": "node Experiment-1/src/lookup.js",
-    "experiment:lookups": "node Experiment-1/src/lookup.js"
+    "experiment:lookups": "node Experiment-1/src/lookup.js",
+    "experiment2:benchmark": "node Experiment-2/src/benchmark.js"
   },
   "keywords": [
     "postgresql",
