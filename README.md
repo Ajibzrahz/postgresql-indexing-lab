@@ -60,6 +60,8 @@ Ticket categories include plumbing, electrical, furniture, and other.
 
 For the full Experiment 1 setup, methodology, benchmark results, and write-up, see [Experiment 1.docx](./Experiment-1/Experiment%201.docx).
 
+For the Experiment 2 write-cost and HOT-update comparison, see [Experiment 2.docx](./Experiment-2/Experiment%202.docx).
+
 ### 1. Foreign Key Constraints and Cascading Deletes
 
 Tested the relationship between users and tickets using a foreign key constraint.

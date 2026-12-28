@@ -7,7 +7,7 @@ const pool = new Pool({
   user: "postgres",
   port: 5432,
   password: process.env.DATABASE_PASSWORD,
-  database: "indexlab-expr1",
+  database: "indexlab-expr2",
 });
 
 pool.on("connect", () => {
